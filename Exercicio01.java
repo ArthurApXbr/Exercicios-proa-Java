@@ -15,7 +15,7 @@ public class Exercicio01 {
         System.out.println("Soma: " + (n1 + n2));
         System.out.println("Subtracao: " + (n1 - n2));
         System.out.println("Multiplicacao: " + (n1 * n2));
-        System.out.println("Divisao: " + ((float)n1 / n2));
+        System.out.println("Divisao: " + (n1 / n2));
 
         entrada.close();
     }
